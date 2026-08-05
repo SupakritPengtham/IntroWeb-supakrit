@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Form</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="CSS/styles.css" rel="stylesheet">
+</head>
+<body>
+
+<h2>Form</h2>
+<p>This is a simple form example.</p>
+
+<header>
+  <h1>Form 2</h1>
+</header>
+
+<section>
+  <nav>
+    <ul>
+      <li><a href="layout.html">Layout</a></li>
+      <li><a href="#">Paris</a></li>
+      <li><a href="#">Tokyo</a></li>
+    </ul>
+  </nav>
+  
+  <article>
+    <h1>กรอกข้อมูล</h1>
+    <form>
+      <div class="mb-3 mt-3">
+      <label for="email" class="form-label">Email:</label>
+      <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
+      </div>
+      <div class="mb-3">
+      <label for="pwd" class="form-label">Password:</label>
+      <input type="password" class="form-control" id="pwd" placeholder="Enter password" name="pswd">
+      </div>
+      <label for="birth">birth date:</label><br>
+      <input type="date" required><br>
+      <label for="Faktime">เวลาตกฟาก:</label><br>
+      <input type="time" required><br>
+      <label for="น้ำหนัก">น้ำหนัก:</label><br>
+      <input type="number" min="30" max="300" required><br>
+      <label for="ส่วนสูง">ส่วนสูง:</label><br>
+      <input type="number" min="100" max="250" required><br>
+      <label for="telephone">เบอร์โทรศัพท์:</label><br>
+      <input type="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required><br>
+      <label for="linkface">Link Facebook:</label><br>
+      <input type="url" required><br>
+      <label for="facepic">ภาพหน้าตรง:</label><br>
+      <input type="file" required><br>
+      <label for="favcolor" >สีที่ชอบ:</label><br>
+      <input type="color" required><br><br>
+      <label for="major">สาขาที่เรียน:</label><br>
+      <input type="radio" name="major" value="IT" required>IT
+      <input type="radio" name="major" value="ITI" required>ITI
+      <input type="radio" name="major" value="INE" required>INE
+      <input type="radio" name="major" value="INET" required>INET
+      <br><br>
+      <label for="favsubject">วิชาที่ชอบ:</label><br>
+      <input type="checkbox" name="favsub1" value="compro">COMPRO<br>
+      <input type="checkbox" name="favsub2" value="INTRO">INTRO <br>
+      <input type="checkbox" name="favsub3" value="ENGLISH">ENGLISH<br>
+      
+      
+      <br><br>
+      <input type="reset" value="reset">
+      <input type="submit" value="submit">
+        <button type="button" class="btn btn-success">Success</button>
+        <button type="button" class="btn btn-warning">Warning</button>
+        <button type="button" class="btn btn-danger">Danger</button>
+    </form>
+  </article>
+</section>
+
+<footer>
+  <p style="color: black;">Footer</p>
+</footer>
+
+</body>
+</html>
+
